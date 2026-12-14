@@ -1,0 +1,1071 @@
+Replicated time-horizon experiment
+Horizons (hours): 6, 12, 24, 48, 72
+Trials per policy/horizon: 3
+Workload seeds: 11, 22, 33
+New policy threshold: 0.8
+Cloudlet length remains fixed at 216,000,000 MI.
+
+=== THR+RS | 6 h | seed 11 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 21600.00 sec
+Energy consumption: 10.09 kWh
+Number of VM migrations: 1100
+SLA: 0.03556%
+SLA perf degradation due to migration: 0.26%
+SLA time per active host: 13.56%
+Overall SLA violation: 2.98%
+Average SLA violation: 12.97%
+Number of host shutdowns: 364
+Mean time before a host shutdown: 870.14 sec
+StDev time before a host shutdown: 1346.41 sec
+Mean time before a VM migration: 20.22 sec
+StDev time before a VM migration: 8.03 sec
+Execution time - VM selection mean: 0.00006 sec
+Execution time - VM selection stDev: 0.00033 sec
+Execution time - host selection mean: 0.00006 sec
+Execution time - host selection stDev: 0.00033 sec
+Execution time - VM reallocation mean: 0.00096 sec
+Execution time - VM reallocation stDev: 0.00158 sec
+Execution time - total mean: 0.00224 sec
+Execution time - total stDev: 0.00314 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.2086%
+Peak requested CPU utilization: 208.0409%
+Host mean-utilization coefficient of variation: 1.238484
+
+=== Energy-efficient | 6 h | seed 11 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 21600.00 sec
+Energy consumption: 9.45 kWh
+Number of VM migrations: 476
+SLA: 0.00567%
+SLA perf degradation due to migration: 0.11%
+SLA time per active host: 5.24%
+Overall SLA violation: 0.50%
+Average SLA violation: 9.50%
+Number of host shutdowns: 173
+Mean time before a host shutdown: 1453.54 sec
+StDev time before a host shutdown: 2321.18 sec
+Mean time before a VM migration: 18.45 sec
+StDev time before a VM migration: 7.40 sec
+Execution time - VM selection mean: 0.00000 sec
+Execution time - VM selection stDev: 0.00000 sec
+Execution time - host selection mean: 0.00010 sec
+Execution time - host selection stDev: 0.00051 sec
+Execution time - VM reallocation mean: 0.00025 sec
+Execution time - VM reallocation stDev: 0.00118 sec
+Execution time - total mean: 0.00134 sec
+Execution time - total stDev: 0.00280 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.9177%
+Peak requested CPU utilization: 138.5441%
+Host mean-utilization coefficient of variation: 1.309304
+
+=== THR+RS | 6 h | seed 22 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 21600.00 sec
+Energy consumption: 10.19 kWh
+Number of VM migrations: 1116
+SLA: 0.03575%
+SLA perf degradation due to migration: 0.28%
+SLA time per active host: 12.64%
+Overall SLA violation: 2.65%
+Average SLA violation: 12.66%
+Number of host shutdowns: 368
+Mean time before a host shutdown: 872.84 sec
+StDev time before a host shutdown: 1213.42 sec
+Mean time before a VM migration: 20.26 sec
+StDev time before a VM migration: 8.03 sec
+Execution time - VM selection mean: 0.00006 sec
+Execution time - VM selection stDev: 0.00033 sec
+Execution time - host selection mean: 0.00013 sec
+Execution time - host selection stDev: 0.00058 sec
+Execution time - VM reallocation mean: 0.00072 sec
+Execution time - VM reallocation stDev: 0.00206 sec
+Execution time - total mean: 0.00285 sec
+Execution time - total stDev: 0.00439 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.2679%
+Peak requested CPU utilization: 189.5497%
+Host mean-utilization coefficient of variation: 1.201809
+
+=== Energy-efficient | 6 h | seed 22 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 21600.00 sec
+Energy consumption: 9.53 kWh
+Number of VM migrations: 497
+SLA: 0.00625%
+SLA perf degradation due to migration: 0.12%
+SLA time per active host: 5.38%
+Overall SLA violation: 0.56%
+Average SLA violation: 9.50%
+Number of host shutdowns: 186
+Mean time before a host shutdown: 1451.79 sec
+StDev time before a host shutdown: 2451.79 sec
+Mean time before a VM migration: 18.83 sec
+StDev time before a VM migration: 7.50 sec
+Execution time - VM selection mean: 0.00001 sec
+Execution time - VM selection stDev: 0.00012 sec
+Execution time - host selection mean: 0.00015 sec
+Execution time - host selection stDev: 0.00055 sec
+Execution time - VM reallocation mean: 0.00010 sec
+Execution time - VM reallocation stDev: 0.00061 sec
+Execution time - total mean: 0.00131 sec
+Execution time - total stDev: 0.00249 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.8741%
+Peak requested CPU utilization: 126.0019%
+Host mean-utilization coefficient of variation: 1.337636
+
+=== THR+RS | 6 h | seed 33 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 21600.00 sec
+Energy consumption: 10.13 kWh
+Number of VM migrations: 1111
+SLA: 0.03950%
+SLA perf degradation due to migration: 0.29%
+SLA time per active host: 13.82%
+Overall SLA violation: 3.33%
+Average SLA violation: 13.63%
+Number of host shutdowns: 366
+Mean time before a host shutdown: 865.72 sec
+StDev time before a host shutdown: 1313.51 sec
+Mean time before a VM migration: 20.09 sec
+StDev time before a VM migration: 8.01 sec
+Execution time - VM selection mean: 0.00013 sec
+Execution time - VM selection stDev: 0.00070 sec
+Execution time - host selection mean: 0.00010 sec
+Execution time - host selection stDev: 0.00048 sec
+Execution time - VM reallocation mean: 0.00058 sec
+Execution time - VM reallocation stDev: 0.00109 sec
+Execution time - total mean: 0.00237 sec
+Execution time - total stDev: 0.00269 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.2423%
+Peak requested CPU utilization: 183.8438%
+Host mean-utilization coefficient of variation: 1.231182
+
+=== Energy-efficient | 6 h | seed 33 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 21600.00 sec
+Energy consumption: 9.58 kWh
+Number of VM migrations: 401
+SLA: 0.00397%
+SLA perf degradation due to migration: 0.09%
+SLA time per active host: 4.27%
+Overall SLA violation: 0.38%
+Average SLA violation: 9.25%
+Number of host shutdowns: 167
+Mean time before a host shutdown: 1403.58 sec
+StDev time before a host shutdown: 2376.09 sec
+Mean time before a VM migration: 18.53 sec
+StDev time before a VM migration: 7.25 sec
+Execution time - VM selection mean: 0.00004 sec
+Execution time - VM selection stDev: 0.00036 sec
+Execution time - host selection mean: 0.00000 sec
+Execution time - host selection stDev: 0.00000 sec
+Execution time - VM reallocation mean: 0.00007 sec
+Execution time - VM reallocation stDev: 0.00035 sec
+Execution time - total mean: 0.00065 sec
+Execution time - total stDev: 0.00127 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.7532%
+Peak requested CPU utilization: 128.3848%
+Host mean-utilization coefficient of variation: 1.323193
+
+=== THR+RS | 12 h | seed 11 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 43200.00 sec
+Energy consumption: 20.30 kWh
+Number of VM migrations: 2220
+SLA: 0.03461%
+SLA perf degradation due to migration: 0.26%
+SLA time per active host: 13.47%
+Overall SLA violation: 3.07%
+Average SLA violation: 12.68%
+Number of host shutdowns: 690
+Mean time before a host shutdown: 910.09 sec
+StDev time before a host shutdown: 1271.66 sec
+Mean time before a VM migration: 20.12 sec
+StDev time before a VM migration: 8.01 sec
+Execution time - VM selection mean: 0.00007 sec
+Execution time - VM selection stDev: 0.00069 sec
+Execution time - host selection mean: 0.00006 sec
+Execution time - host selection stDev: 0.00037 sec
+Execution time - VM reallocation mean: 0.00057 sec
+Execution time - VM reallocation stDev: 0.00114 sec
+Execution time - total mean: 0.00194 sec
+Execution time - total stDev: 0.00268 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.1098%
+Peak requested CPU utilization: 194.9083%
+Host mean-utilization coefficient of variation: 1.190543
+
+=== Energy-efficient | 12 h | seed 11 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 43200.00 sec
+Energy consumption: 19.10 kWh
+Number of VM migrations: 873
+SLA: 0.00490%
+SLA perf degradation due to migration: 0.10%
+SLA time per active host: 4.90%
+Overall SLA violation: 0.52%
+Average SLA violation: 9.39%
+Number of host shutdowns: 312
+Mean time before a host shutdown: 1707.50 sec
+StDev time before a host shutdown: 2877.89 sec
+Mean time before a VM migration: 18.51 sec
+StDev time before a VM migration: 7.26 sec
+Execution time - VM selection mean: 0.00001 sec
+Execution time - VM selection stDev: 0.00017 sec
+Execution time - host selection mean: 0.00006 sec
+Execution time - host selection stDev: 0.00031 sec
+Execution time - VM reallocation mean: 0.00012 sec
+Execution time - VM reallocation stDev: 0.00075 sec
+Execution time - total mean: 0.00097 sec
+Execution time - total stDev: 0.00169 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.7621%
+Peak requested CPU utilization: 138.5441%
+Host mean-utilization coefficient of variation: 1.337504
+
+=== THR+RS | 12 h | seed 22 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 43200.00 sec
+Energy consumption: 20.66 kWh
+Number of VM migrations: 2265
+SLA: 0.03901%
+SLA perf degradation due to migration: 0.28%
+SLA time per active host: 13.97%
+Overall SLA violation: 3.29%
+Average SLA violation: 12.95%
+Number of host shutdowns: 727
+Mean time before a host shutdown: 903.36 sec
+StDev time before a host shutdown: 1219.44 sec
+Mean time before a VM migration: 20.54 sec
+StDev time before a VM migration: 7.96 sec
+Execution time - VM selection mean: 0.00013 sec
+Execution time - VM selection stDev: 0.00066 sec
+Execution time - host selection mean: 0.00010 sec
+Execution time - host selection stDev: 0.00040 sec
+Execution time - VM reallocation mean: 0.00065 sec
+Execution time - VM reallocation stDev: 0.00141 sec
+Execution time - total mean: 0.00217 sec
+Execution time - total stDev: 0.00288 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.2589%
+Peak requested CPU utilization: 196.7635%
+Host mean-utilization coefficient of variation: 1.166990
+
+=== Energy-efficient | 12 h | seed 22 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 43200.00 sec
+Energy consumption: 19.15 kWh
+Number of VM migrations: 902
+SLA: 0.00542%
+SLA perf degradation due to migration: 0.11%
+SLA time per active host: 5.02%
+Overall SLA violation: 0.55%
+Average SLA violation: 9.54%
+Number of host shutdowns: 323
+Mean time before a host shutdown: 1768.86 sec
+StDev time before a host shutdown: 3223.41 sec
+Mean time before a VM migration: 18.61 sec
+StDev time before a VM migration: 7.37 sec
+Execution time - VM selection mean: 0.00010 sec
+Execution time - VM selection stDev: 0.00061 sec
+Execution time - host selection mean: 0.00015 sec
+Execution time - host selection stDev: 0.00099 sec
+Execution time - VM reallocation mean: 0.00015 sec
+Execution time - VM reallocation stDev: 0.00103 sec
+Execution time - total mean: 0.00075 sec
+Execution time - total stDev: 0.00201 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.7676%
+Peak requested CPU utilization: 126.0019%
+Host mean-utilization coefficient of variation: 1.354890
+
+=== THR+RS | 12 h | seed 33 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 43200.00 sec
+Energy consumption: 20.79 kWh
+Number of VM migrations: 2312
+SLA: 0.03762%
+SLA perf degradation due to migration: 0.28%
+SLA time per active host: 13.38%
+Overall SLA violation: 3.18%
+Average SLA violation: 13.09%
+Number of host shutdowns: 730
+Mean time before a host shutdown: 900.37 sec
+StDev time before a host shutdown: 1198.92 sec
+Mean time before a VM migration: 20.06 sec
+StDev time before a VM migration: 8.00 sec
+Execution time - VM selection mean: 0.00005 sec
+Execution time - VM selection stDev: 0.00051 sec
+Execution time - host selection mean: 0.00025 sec
+Execution time - host selection stDev: 0.00142 sec
+Execution time - VM reallocation mean: 0.00064 sec
+Execution time - VM reallocation stDev: 0.00135 sec
+Execution time - total mean: 0.00210 sec
+Execution time - total stDev: 0.00235 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.3433%
+Peak requested CPU utilization: 192.9544%
+Host mean-utilization coefficient of variation: 1.163684
+
+=== Energy-efficient | 12 h | seed 33 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 43200.00 sec
+Energy consumption: 19.28 kWh
+Number of VM migrations: 851
+SLA: 0.00540%
+SLA perf degradation due to migration: 0.10%
+SLA time per active host: 5.51%
+Overall SLA violation: 0.59%
+Average SLA violation: 9.34%
+Number of host shutdowns: 322
+Mean time before a host shutdown: 1751.25 sec
+StDev time before a host shutdown: 3223.63 sec
+Mean time before a VM migration: 18.42 sec
+StDev time before a VM migration: 7.16 sec
+Execution time - VM selection mean: 0.00003 sec
+Execution time - VM selection stDev: 0.00024 sec
+Execution time - host selection mean: 0.00002 sec
+Execution time - host selection stDev: 0.00019 sec
+Execution time - VM reallocation mean: 0.00009 sec
+Execution time - VM reallocation stDev: 0.00064 sec
+Execution time - total mean: 0.00050 sec
+Execution time - total stDev: 0.00139 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.7804%
+Peak requested CPU utilization: 142.3289%
+Host mean-utilization coefficient of variation: 1.337269
+
+=== THR+RS | 24 h | seed 11 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 86400.00 sec
+Energy consumption: 41.13 kWh
+Number of VM migrations: 4442
+SLA: 0.03662%
+SLA perf degradation due to migration: 0.27%
+SLA time per active host: 13.70%
+Overall SLA violation: 3.41%
+Average SLA violation: 13.11%
+Number of host shutdowns: 1390
+Mean time before a host shutdown: 930.24 sec
+StDev time before a host shutdown: 1353.21 sec
+Mean time before a VM migration: 20.39 sec
+StDev time before a VM migration: 7.99 sec
+Execution time - VM selection mean: 0.00003 sec
+Execution time - VM selection stDev: 0.00023 sec
+Execution time - host selection mean: 0.00013 sec
+Execution time - host selection stDev: 0.00066 sec
+Execution time - VM reallocation mean: 0.00038 sec
+Execution time - VM reallocation stDev: 0.00124 sec
+Execution time - total mean: 0.00114 sec
+Execution time - total stDev: 0.00218 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.1818%
+Peak requested CPU utilization: 215.3926%
+Host mean-utilization coefficient of variation: 1.153979
+
+=== Energy-efficient | 24 h | seed 11 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 86400.00 sec
+Energy consumption: 38.36 kWh
+Number of VM migrations: 1671
+SLA: 0.00449%
+SLA perf degradation due to migration: 0.10%
+SLA time per active host: 4.61%
+Overall SLA violation: 0.48%
+Average SLA violation: 9.47%
+Number of host shutdowns: 589
+Mean time before a host shutdown: 1891.84 sec
+StDev time before a host shutdown: 3294.46 sec
+Mean time before a VM migration: 18.48 sec
+StDev time before a VM migration: 7.19 sec
+Execution time - VM selection mean: 0.00001 sec
+Execution time - VM selection stDev: 0.00017 sec
+Execution time - host selection mean: 0.00021 sec
+Execution time - host selection stDev: 0.00064 sec
+Execution time - VM reallocation mean: 0.00011 sec
+Execution time - VM reallocation stDev: 0.00059 sec
+Execution time - total mean: 0.00058 sec
+Execution time - total stDev: 0.00110 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.7049%
+Peak requested CPU utilization: 138.5441%
+Host mean-utilization coefficient of variation: 1.336322
+
+=== THR+RS | 24 h | seed 22 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 86400.00 sec
+Energy consumption: 41.27 kWh
+Number of VM migrations: 4419
+SLA: 0.03664%
+SLA perf degradation due to migration: 0.27%
+SLA time per active host: 13.79%
+Overall SLA violation: 3.24%
+Average SLA violation: 12.89%
+Number of host shutdowns: 1405
+Mean time before a host shutdown: 930.88 sec
+StDev time before a host shutdown: 1344.10 sec
+Mean time before a VM migration: 20.42 sec
+StDev time before a VM migration: 7.96 sec
+Execution time - VM selection mean: 0.00002 sec
+Execution time - VM selection stDev: 0.00021 sec
+Execution time - host selection mean: 0.00007 sec
+Execution time - host selection stDev: 0.00055 sec
+Execution time - VM reallocation mean: 0.00038 sec
+Execution time - VM reallocation stDev: 0.00117 sec
+Execution time - total mean: 0.00111 sec
+Execution time - total stDev: 0.00211 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.1674%
+Peak requested CPU utilization: 201.8111%
+Host mean-utilization coefficient of variation: 1.172285
+
+=== Energy-efficient | 24 h | seed 22 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 86400.00 sec
+Energy consumption: 38.66 kWh
+Number of VM migrations: 1788
+SLA: 0.00556%
+SLA perf degradation due to migration: 0.11%
+SLA time per active host: 5.21%
+Overall SLA violation: 0.57%
+Average SLA violation: 9.51%
+Number of host shutdowns: 617
+Mean time before a host shutdown: 1869.54 sec
+StDev time before a host shutdown: 3256.82 sec
+Mean time before a VM migration: 18.69 sec
+StDev time before a VM migration: 7.29 sec
+Execution time - VM selection mean: 0.00002 sec
+Execution time - VM selection stDev: 0.00027 sec
+Execution time - host selection mean: 0.00014 sec
+Execution time - host selection stDev: 0.00085 sec
+Execution time - VM reallocation mean: 0.00002 sec
+Execution time - VM reallocation stDev: 0.00021 sec
+Execution time - total mean: 0.00042 sec
+Execution time - total stDev: 0.00125 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.7985%
+Peak requested CPU utilization: 136.5759%
+Host mean-utilization coefficient of variation: 1.324975
+
+=== THR+RS | 24 h | seed 33 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 86400.00 sec
+Energy consumption: 41.62 kWh
+Number of VM migrations: 4510
+SLA: 0.03631%
+SLA perf degradation due to migration: 0.27%
+SLA time per active host: 13.47%
+Overall SLA violation: 3.27%
+Average SLA violation: 13.23%
+Number of host shutdowns: 1404
+Mean time before a host shutdown: 938.95 sec
+StDev time before a host shutdown: 1339.00 sec
+Mean time before a VM migration: 20.39 sec
+StDev time before a VM migration: 7.99 sec
+Execution time - VM selection mean: 0.00007 sec
+Execution time - VM selection stDev: 0.00092 sec
+Execution time - host selection mean: 0.00011 sec
+Execution time - host selection stDev: 0.00066 sec
+Execution time - VM reallocation mean: 0.00042 sec
+Execution time - VM reallocation stDev: 0.00113 sec
+Execution time - total mean: 0.00141 sec
+Execution time - total stDev: 0.00246 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.2386%
+Peak requested CPU utilization: 223.2356%
+Host mean-utilization coefficient of variation: 1.143935
+
+=== Energy-efficient | 24 h | seed 33 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 86400.00 sec
+Energy consumption: 38.86 kWh
+Number of VM migrations: 1657
+SLA: 0.00515%
+SLA perf degradation due to migration: 0.10%
+SLA time per active host: 5.31%
+Overall SLA violation: 0.60%
+Average SLA violation: 9.45%
+Number of host shutdowns: 601
+Mean time before a host shutdown: 1935.63 sec
+StDev time before a host shutdown: 3589.90 sec
+Mean time before a VM migration: 18.44 sec
+StDev time before a VM migration: 7.13 sec
+Execution time - VM selection mean: 0.00002 sec
+Execution time - VM selection stDev: 0.00021 sec
+Execution time - host selection mean: 0.00011 sec
+Execution time - host selection stDev: 0.00061 sec
+Execution time - VM reallocation mean: 0.00005 sec
+Execution time - VM reallocation stDev: 0.00036 sec
+Execution time - total mean: 0.00048 sec
+Execution time - total stDev: 0.00133 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.6976%
+Peak requested CPU utilization: 142.3289%
+Host mean-utilization coefficient of variation: 1.295009
+
+=== THR+RS | 48 h | seed 11 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 172800.00 sec
+Energy consumption: 82.83 kWh
+Number of VM migrations: 8955
+SLA: 0.03732%
+SLA perf degradation due to migration: 0.28%
+SLA time per active host: 13.57%
+Overall SLA violation: 3.12%
+Average SLA violation: 12.97%
+Number of host shutdowns: 2805
+Mean time before a host shutdown: 936.56 sec
+StDev time before a host shutdown: 1360.01 sec
+Mean time before a VM migration: 20.32 sec
+StDev time before a VM migration: 7.97 sec
+Execution time - VM selection mean: 0.00005 sec
+Execution time - VM selection stDev: 0.00065 sec
+Execution time - host selection mean: 0.00012 sec
+Execution time - host selection stDev: 0.00085 sec
+Execution time - VM reallocation mean: 0.00028 sec
+Execution time - VM reallocation stDev: 0.00126 sec
+Execution time - total mean: 0.00094 sec
+Execution time - total stDev: 0.00233 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.2455%
+Peak requested CPU utilization: 224.0551%
+Host mean-utilization coefficient of variation: 1.140419
+
+=== Energy-efficient | 48 h | seed 11 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 172800.00 sec
+Energy consumption: 76.65 kWh
+Number of VM migrations: 3279
+SLA: 0.00470%
+SLA perf degradation due to migration: 0.10%
+SLA time per active host: 4.88%
+Overall SLA violation: 0.50%
+Average SLA violation: 9.41%
+Number of host shutdowns: 1137
+Mean time before a host shutdown: 2045.60 sec
+StDev time before a host shutdown: 3801.32 sec
+Mean time before a VM migration: 18.42 sec
+StDev time before a VM migration: 7.14 sec
+Execution time - VM selection mean: 0.00001 sec
+Execution time - VM selection stDev: 0.00017 sec
+Execution time - host selection mean: 0.00019 sec
+Execution time - host selection stDev: 0.00089 sec
+Execution time - VM reallocation mean: 0.00006 sec
+Execution time - VM reallocation stDev: 0.00040 sec
+Execution time - total mean: 0.00053 sec
+Execution time - total stDev: 0.00144 sec
+
+Additional metrics:
+Completed cloudlets: 7/50
+Mean finished-cloudlet completion time: 170871.5286 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.6274%
+Peak requested CPU utilization: 138.5441%
+Host mean-utilization coefficient of variation: 1.344749
+
+=== THR+RS | 48 h | seed 22 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 172800.00 sec
+Energy consumption: 82.58 kWh
+Number of VM migrations: 8873
+SLA: 0.03595%
+SLA perf degradation due to migration: 0.26%
+SLA time per active host: 13.60%
+Overall SLA violation: 2.99%
+Average SLA violation: 12.85%
+Number of host shutdowns: 2743
+Mean time before a host shutdown: 954.39 sec
+StDev time before a host shutdown: 1407.85 sec
+Mean time before a VM migration: 20.23 sec
+StDev time before a VM migration: 8.00 sec
+Execution time - VM selection mean: 0.00003 sec
+Execution time - VM selection stDev: 0.00051 sec
+Execution time - host selection mean: 0.00010 sec
+Execution time - host selection stDev: 0.00071 sec
+Execution time - VM reallocation mean: 0.00032 sec
+Execution time - VM reallocation stDev: 0.00130 sec
+Execution time - total mean: 0.00108 sec
+Execution time - total stDev: 0.00226 sec
+
+Additional metrics:
+Completed cloudlets: 0/50
+Mean finished-cloudlet completion time: 0.0000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.1526%
+Peak requested CPU utilization: 189.7948%
+Host mean-utilization coefficient of variation: 1.164058
+
+=== Energy-efficient | 48 h | seed 22 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 172800.00 sec
+Energy consumption: 77.30 kWh
+Number of VM migrations: 3428
+SLA: 0.00510%
+SLA perf degradation due to migration: 0.10%
+SLA time per active host: 4.98%
+Overall SLA violation: 0.54%
+Average SLA violation: 9.49%
+Number of host shutdowns: 1179
+Mean time before a host shutdown: 1990.26 sec
+StDev time before a host shutdown: 3482.27 sec
+Mean time before a VM migration: 18.56 sec
+StDev time before a VM migration: 7.21 sec
+Execution time - VM selection mean: 0.00006 sec
+Execution time - VM selection stDev: 0.00042 sec
+Execution time - host selection mean: 0.00015 sec
+Execution time - host selection stDev: 0.00055 sec
+Execution time - VM reallocation mean: 0.00001 sec
+Execution time - VM reallocation stDev: 0.00018 sec
+Execution time - total mean: 0.00038 sec
+Execution time - total stDev: 0.00103 sec
+
+Additional metrics:
+Completed cloudlets: 2/50
+Mean finished-cloudlet completion time: 171300.1000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.6946%
+Peak requested CPU utilization: 147.1432%
+Host mean-utilization coefficient of variation: 1.319794
+
+=== THR+RS | 48 h | seed 33 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 172800.00 sec
+Energy consumption: 82.99 kWh
+Number of VM migrations: 8860
+SLA: 0.03525%
+SLA perf degradation due to migration: 0.27%
+SLA time per active host: 13.25%
+Overall SLA violation: 2.99%
+Average SLA violation: 12.83%
+Number of host shutdowns: 2796
+Mean time before a host shutdown: 942.63 sec
+StDev time before a host shutdown: 1392.30 sec
+Mean time before a VM migration: 20.23 sec
+StDev time before a VM migration: 7.97 sec
+Execution time - VM selection mean: 0.00000 sec
+Execution time - VM selection stDev: 0.00006 sec
+Execution time - host selection mean: 0.00011 sec
+Execution time - host selection stDev: 0.00067 sec
+Execution time - VM reallocation mean: 0.00041 sec
+Execution time - VM reallocation stDev: 0.00166 sec
+Execution time - total mean: 0.00108 sec
+Execution time - total stDev: 0.00247 sec
+
+Additional metrics:
+Completed cloudlets: 1/50
+Mean finished-cloudlet completion time: 172227.9400 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 17.2015%
+Peak requested CPU utilization: 217.3023%
+Host mean-utilization coefficient of variation: 1.144426
+
+=== Energy-efficient | 48 h | seed 33 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 172800.00 sec
+Energy consumption: 77.42 kWh
+Number of VM migrations: 3285
+SLA: 0.00507%
+SLA perf degradation due to migration: 0.10%
+SLA time per active host: 5.16%
+Overall SLA violation: 0.52%
+Average SLA violation: 9.33%
+Number of host shutdowns: 1173
+Mean time before a host shutdown: 1998.97 sec
+StDev time before a host shutdown: 3679.05 sec
+Mean time before a VM migration: 18.50 sec
+StDev time before a VM migration: 7.13 sec
+Execution time - VM selection mean: 0.00008 sec
+Execution time - VM selection stDev: 0.00099 sec
+Execution time - host selection mean: 0.00023 sec
+Execution time - host selection stDev: 0.00118 sec
+Execution time - VM reallocation mean: 0.00003 sec
+Execution time - VM reallocation stDev: 0.00034 sec
+Execution time - total mean: 0.00053 sec
+Execution time - total stDev: 0.00189 sec
+
+Additional metrics:
+Completed cloudlets: 3/50
+Mean finished-cloudlet completion time: 170004.7400 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 15.6598%
+Peak requested CPU utilization: 142.3289%
+Host mean-utilization coefficient of variation: 1.309031
+
+=== THR+RS | 72 h | seed 11 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 172800.1 173100.1 173400.1 173700.1 174000.1 174300.1 174600.1 174900.1 175200.1 175500.1 175800.1 176100.1 176400.1 176700.1 177000.1 177300.1 177600.1 177900.1 178200.1 178500.1 178800.1 179100.1 179400.1 179700.1 180000.1 180300.1 180600.1 180900.1 181200.1 181500.1 181800.1 182100.1 182400.1 182700.1 183000.1 183300.1 183600.1 183900.1 184200.1 184500.1 184800.1 185100.1 185400.1 185700.1 186000.1 186300.1 186600.1 186900.1 187200.1 187500.1 187800.1 188100.1 188400.1 188700.1 189000.1 189300.1 189600.1 189900.1 190200.1 190500.1 190800.1 191100.1 191400.1 191700.1 192000.1 192300.1 192600.1 192900.1 193200.1 193500.1 193800.1 194100.1 194400.1 194700.1 195000.1 195300.1 195600.1 195900.1 196200.1 196500.1 196800.1 197100.1 197400.1 197700.1 198000.1 198300.1 198600.1 198900.1 199200.1 199500.1 199800.1 200100.1 200400.1 200700.1 201000.1 201300.1 201600.1 201900.1 202200.1 202500.1 202800.1 203100.1 203400.1 203700.1 204000.1 204300.1 204600.1 204900.1 205200.1 205500.1 205800.1 206100.1 206400.1 206700.1 207000.1 207300.1 207600.1 207900.1 208200.1 208500.1 208800.1 209100.1 209400.1 209700.1 210000.1 210300.1 210600.1 210900.1 211200.1 211500.1 211800.1 212100.1 212400.1 212700.1 213000.1 213300.1 213600.1 213900.1 214200.1 214500.1 214800.1 215100.1 215400.1 215700.1 216000.1 216300.1 216600.1 216900.1 217200.1 217500.1 217800.1 218100.1 218400.1 218700.1 219000.1 219300.1 219600.1 219900.1 220200.1 220500.1 220800.1 221100.1 221400.1 221700.1 222000.1 222300.1 222600.1 222900.1 223200.1 223500.1 223800.1 224100.1 224400.1 224700.1 225000.1 225300.1 225600.1 225900.1 226200.1 226500.1 226800.1 227100.1 227400.1 227700.1 228000.1 228300.1 228600.1 228900.1 229200.1 229500.1 229800.1 230100.1 230400.1 230700.1 231000.1 231300.1 231600.1 231900.1 232200.1 232500.1 232800.1 233100.1 233400.1 233700.1 234000.1 234300.1 234600.1 234900.1 235200.1 235500.1 235800.1 236100.1 236400.1 236700.1 237000.1 237300.1 237600.1 237900.1 238200.1 238500.1 238800.1 239100.1 239400.1 239700.1 240000.1 240300.1 240600.1 240900.1 241200.1 241500.1 241800.1 242100.1 242400.1 242700.1 243000.1 243300.1 243600.1 243900.1 244200.1 244500.1 244800.1 245100.1 245400.1 245700.1 246000.1 246300.1 246600.1 246900.1 247200.1 247500.1 247800.1 248100.1 248400.1 248700.1 249000.1 249300.1 249600.1 249900.1 250200.1 250500.1 250800.1 251100.1 251400.1 251700.1 252000.1 252300.1 252600.1 252900.1 253200.1 253500.1 253800.1 254100.1 254400.1 254700.1 255000.1 255300.1 255600.1 255900.1 256200.1 256500.1 256800.1 257100.1 257400.1 257700.1 258000.1 258300.1 258600.1 258900.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 259200.00 sec
+Energy consumption: 103.76 kWh
+Number of VM migrations: 11445
+SLA: 0.03600%
+SLA perf degradation due to migration: 0.27%
+SLA time per active host: 13.51%
+Overall SLA violation: 3.00%
+Average SLA violation: 12.79%
+Number of host shutdowns: 3502
+Mean time before a host shutdown: 946.52 sec
+StDev time before a host shutdown: 1420.64 sec
+Mean time before a VM migration: 20.68 sec
+StDev time before a VM migration: 8.11 sec
+Execution time - VM selection mean: 0.00002 sec
+Execution time - VM selection stDev: 0.00030 sec
+Execution time - host selection mean: 0.00016 sec
+Execution time - host selection stDev: 0.00107 sec
+Execution time - VM reallocation mean: 0.00015 sec
+Execution time - VM reallocation stDev: 0.00077 sec
+Execution time - total mean: 0.00083 sec
+Execution time - total stDev: 0.00214 sec
+
+Additional metrics:
+Completed cloudlets: 26/50
+Mean finished-cloudlet completion time: 201746.5923 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 14.8436%
+Peak requested CPU utilization: 198.6246%
+Host mean-utilization coefficient of variation: 1.233270
+
+=== Energy-efficient | 72 h | seed 11 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 172800.1 173100.1 173400.1 173700.1 174000.1 174300.1 174600.1 174900.1 175200.1 175500.1 175800.1 176100.1 176400.1 176700.1 177000.1 177300.1 177600.1 177900.1 178200.1 178500.1 178800.1 179100.1 179400.1 179700.1 180000.1 180300.1 180600.1 180900.1 181200.1 181500.1 181800.1 182100.1 182400.1 182700.1 183000.1 183300.1 183600.1 183900.1 184200.1 184500.1 184800.1 185100.1 185400.1 185700.1 186000.1 186300.1 186600.1 186900.1 187200.1 187500.1 187800.1 188100.1 188400.1 188700.1 189000.1 189300.1 189600.1 189900.1 190200.1 190500.1 190800.1 191100.1 191400.1 191700.1 192000.1 192300.1 192600.1 192900.1 193200.1 193500.1 193800.1 194100.1 194400.1 194700.1 195000.1 195300.1 195600.1 195900.1 196200.1 196500.1 196800.1 197100.1 197400.1 197700.1 198000.1 198300.1 198600.1 198900.1 199200.1 199500.1 199800.1 200100.1 200400.1 200700.1 201000.1 201300.1 201600.1 201900.1 202200.1 202500.1 202800.1 203100.1 203400.1 203700.1 204000.1 204300.1 204600.1 204900.1 205200.1 205500.1 205800.1 206100.1 206400.1 206700.1 207000.1 207300.1 207600.1 207900.1 208200.1 208500.1 208800.1 209100.1 209400.1 209700.1 210000.1 210300.1 210600.1 210900.1 211200.1 211500.1 211800.1 212100.1 212400.1 212700.1 213000.1 213300.1 213600.1 213900.1 214200.1 214500.1 214800.1 215100.1 215400.1 215700.1 216000.1 216300.1 216600.1 216900.1 217200.1 217500.1 217800.1 218100.1 218400.1 218700.1 219000.1 219300.1 219600.1 219900.1 220200.1 220500.1 220800.1 221100.1 221400.1 221700.1 222000.1 222300.1 222600.1 222900.1 223200.1 223500.1 223800.1 224100.1 224400.1 224700.1 225000.1 225300.1 225600.1 225900.1 226200.1 226500.1 226800.1 227100.1 227400.1 227700.1 228000.1 228300.1 228600.1 228900.1 229200.1 229500.1 229800.1 230100.1 230400.1 230700.1 231000.1 231300.1 231600.1 231900.1 232200.1 232500.1 232800.1 233100.1 233400.1 233700.1 234000.1 234300.1 234600.1 234900.1 235200.1 235500.1 235800.1 236100.1 236400.1 236700.1 237000.1 237300.1 237600.1 237900.1 238200.1 238500.1 238800.1 239100.1 239400.1 239700.1 240000.1 240300.1 240600.1 240900.1 241200.1 241500.1 241800.1 242100.1 242400.1 242700.1 243000.1 243300.1 243600.1 243900.1 244200.1 244500.1 244800.1 245100.1 245400.1 245700.1 246000.1 246300.1 246600.1 246900.1 247200.1 247500.1 247800.1 248100.1 248400.1 248700.1 249000.1 249300.1 249600.1 249900.1 250200.1 250500.1 250800.1 251100.1 251400.1 251700.1 252000.1 252300.1 252600.1 252900.1 253200.1 253500.1 253800.1 254100.1 254400.1 254700.1 255000.1 255300.1 255600.1 255900.1 256200.1 256500.1 256800.1 257100.1 257400.1 257700.1 258000.1 258300.1 258600.1 258900.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 259200.00 sec
+Energy consumption: 93.08 kWh
+Number of VM migrations: 3715
+SLA: 0.00427%
+SLA perf degradation due to migration: 0.09%
+SLA time per active host: 4.57%
+Overall SLA violation: 0.45%
+Average SLA violation: 9.38%
+Number of host shutdowns: 1299
+Mean time before a host shutdown: 2109.58 sec
+StDev time before a host shutdown: 4214.47 sec
+Mean time before a VM migration: 19.07 sec
+StDev time before a VM migration: 7.36 sec
+Execution time - VM selection mean: 0.00000 sec
+Execution time - VM selection stDev: 0.00010 sec
+Execution time - host selection mean: 0.00020 sec
+Execution time - host selection stDev: 0.00086 sec
+Execution time - VM reallocation mean: 0.00003 sec
+Execution time - VM reallocation stDev: 0.00045 sec
+Execution time - total mean: 0.00043 sec
+Execution time - total stDev: 0.00131 sec
+
+Additional metrics:
+Completed cloudlets: 26/50
+Mean finished-cloudlet completion time: 196029.7000 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 13.7941%
+Peak requested CPU utilization: 138.5441%
+Host mean-utilization coefficient of variation: 1.373889
+
+=== THR+RS | 72 h | seed 22 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 172800.1 173100.1 173400.1 173700.1 174000.1 174300.1 174600.1 174900.1 175200.1 175500.1 175800.1 176100.1 176400.1 176700.1 177000.1 177300.1 177600.1 177900.1 178200.1 178500.1 178800.1 179100.1 179400.1 179700.1 180000.1 180300.1 180600.1 180900.1 181200.1 181500.1 181800.1 182100.1 182400.1 182700.1 183000.1 183300.1 183600.1 183900.1 184200.1 184500.1 184800.1 185100.1 185400.1 185700.1 186000.1 186300.1 186600.1 186900.1 187200.1 187500.1 187800.1 188100.1 188400.1 188700.1 189000.1 189300.1 189600.1 189900.1 190200.1 190500.1 190800.1 191100.1 191400.1 191700.1 192000.1 192300.1 192600.1 192900.1 193200.1 193500.1 193800.1 194100.1 194400.1 194700.1 195000.1 195300.1 195600.1 195900.1 196200.1 196500.1 196800.1 197100.1 197400.1 197700.1 198000.1 198300.1 198600.1 198900.1 199200.1 199500.1 199800.1 200100.1 200400.1 200700.1 201000.1 201300.1 201600.1 201900.1 202200.1 202500.1 202800.1 203100.1 203400.1 203700.1 204000.1 204300.1 204600.1 204900.1 205200.1 205500.1 205800.1 206100.1 206400.1 206700.1 207000.1 207300.1 207600.1 207900.1 208200.1 208500.1 208800.1 209100.1 209400.1 209700.1 210000.1 210300.1 210600.1 210900.1 211200.1 211500.1 211800.1 212100.1 212400.1 212700.1 213000.1 213300.1 213600.1 213900.1 214200.1 214500.1 214800.1 215100.1 215400.1 215700.1 216000.1 216300.1 216600.1 216900.1 217200.1 217500.1 217800.1 218100.1 218400.1 218700.1 219000.1 219300.1 219600.1 219900.1 220200.1 220500.1 220800.1 221100.1 221400.1 221700.1 222000.1 222300.1 222600.1 222900.1 223200.1 223500.1 223800.1 224100.1 224400.1 224700.1 225000.1 225300.1 225600.1 225900.1 226200.1 226500.1 226800.1 227100.1 227400.1 227700.1 228000.1 228300.1 228600.1 228900.1 229200.1 229500.1 229800.1 230100.1 230400.1 230700.1 231000.1 231300.1 231600.1 231900.1 232200.1 232500.1 232800.1 233100.1 233400.1 233700.1 234000.1 234300.1 234600.1 234900.1 235200.1 235500.1 235800.1 236100.1 236400.1 236700.1 237000.1 237300.1 237600.1 237900.1 238200.1 238500.1 238800.1 239100.1 239400.1 239700.1 240000.1 240300.1 240600.1 240900.1 241200.1 241500.1 241800.1 242100.1 242400.1 242700.1 243000.1 243300.1 243600.1 243900.1 244200.1 244500.1 244800.1 245100.1 245400.1 245700.1 246000.1 246300.1 246600.1 246900.1 247200.1 247500.1 247800.1 248100.1 248400.1 248700.1 249000.1 249300.1 249600.1 249900.1 250200.1 250500.1 250800.1 251100.1 251400.1 251700.1 252000.1 252300.1 252600.1 252900.1 253200.1 253500.1 253800.1 254100.1 254400.1 254700.1 255000.1 255300.1 255600.1 255900.1 256200.1 256500.1 256800.1 257100.1 257400.1 257700.1 258000.1 258300.1 258600.1 258900.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 259200.00 sec
+Energy consumption: 103.28 kWh
+Number of VM migrations: 11405
+SLA: 0.03504%
+SLA perf degradation due to migration: 0.26%
+SLA time per active host: 13.22%
+Overall SLA violation: 2.95%
+Average SLA violation: 12.88%
+Number of host shutdowns: 3461
+Mean time before a host shutdown: 951.80 sec
+StDev time before a host shutdown: 1418.62 sec
+Mean time before a VM migration: 20.49 sec
+StDev time before a VM migration: 8.12 sec
+Execution time - VM selection mean: 0.00002 sec
+Execution time - VM selection stDev: 0.00016 sec
+Execution time - host selection mean: 0.00014 sec
+Execution time - host selection stDev: 0.00102 sec
+Execution time - VM reallocation mean: 0.00026 sec
+Execution time - VM reallocation stDev: 0.00110 sec
+Execution time - total mean: 0.00086 sec
+Execution time - total stDev: 0.00208 sec
+
+Additional metrics:
+Completed cloudlets: 26/50
+Mean finished-cloudlet completion time: 202674.6249 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 14.8933%
+Peak requested CPU utilization: 227.4976%
+Host mean-utilization coefficient of variation: 1.212801
+
+=== Energy-efficient | 72 h | seed 22 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 172800.1 173100.1 173400.1 173700.1 174000.1 174300.1 174600.1 174900.1 175200.1 175500.1 175800.1 176100.1 176400.1 176700.1 177000.1 177300.1 177600.1 177900.1 178200.1 178500.1 178800.1 179100.1 179400.1 179700.1 180000.1 180300.1 180600.1 180900.1 181200.1 181500.1 181800.1 182100.1 182400.1 182700.1 183000.1 183300.1 183600.1 183900.1 184200.1 184500.1 184800.1 185100.1 185400.1 185700.1 186000.1 186300.1 186600.1 186900.1 187200.1 187500.1 187800.1 188100.1 188400.1 188700.1 189000.1 189300.1 189600.1 189900.1 190200.1 190500.1 190800.1 191100.1 191400.1 191700.1 192000.1 192300.1 192600.1 192900.1 193200.1 193500.1 193800.1 194100.1 194400.1 194700.1 195000.1 195300.1 195600.1 195900.1 196200.1 196500.1 196800.1 197100.1 197400.1 197700.1 198000.1 198300.1 198600.1 198900.1 199200.1 199500.1 199800.1 200100.1 200400.1 200700.1 201000.1 201300.1 201600.1 201900.1 202200.1 202500.1 202800.1 203100.1 203400.1 203700.1 204000.1 204300.1 204600.1 204900.1 205200.1 205500.1 205800.1 206100.1 206400.1 206700.1 207000.1 207300.1 207600.1 207900.1 208200.1 208500.1 208800.1 209100.1 209400.1 209700.1 210000.1 210300.1 210600.1 210900.1 211200.1 211500.1 211800.1 212100.1 212400.1 212700.1 213000.1 213300.1 213600.1 213900.1 214200.1 214500.1 214800.1 215100.1 215400.1 215700.1 216000.1 216300.1 216600.1 216900.1 217200.1 217500.1 217800.1 218100.1 218400.1 218700.1 219000.1 219300.1 219600.1 219900.1 220200.1 220500.1 220800.1 221100.1 221400.1 221700.1 222000.1 222300.1 222600.1 222900.1 223200.1 223500.1 223800.1 224100.1 224400.1 224700.1 225000.1 225300.1 225600.1 225900.1 226200.1 226500.1 226800.1 227100.1 227400.1 227700.1 228000.1 228300.1 228600.1 228900.1 229200.1 229500.1 229800.1 230100.1 230400.1 230700.1 231000.1 231300.1 231600.1 231900.1 232200.1 232500.1 232800.1 233100.1 233400.1 233700.1 234000.1 234300.1 234600.1 234900.1 235200.1 235500.1 235800.1 236100.1 236400.1 236700.1 237000.1 237300.1 237600.1 237900.1 238200.1 238500.1 238800.1 239100.1 239400.1 239700.1 240000.1 240300.1 240600.1 240900.1 241200.1 241500.1 241800.1 242100.1 242400.1 242700.1 243000.1 243300.1 243600.1 243900.1 244200.1 244500.1 244800.1 245100.1 245400.1 245700.1 246000.1 246300.1 246600.1 246900.1 247200.1 247500.1 247800.1 248100.1 248400.1 248700.1 249000.1 249300.1 249600.1 249900.1 250200.1 250500.1 250800.1 251100.1 251400.1 251700.1 252000.1 252300.1 252600.1 252900.1 253200.1 253500.1 253800.1 254100.1 254400.1 254700.1 255000.1 255300.1 255600.1 255900.1 256200.1 256500.1 256800.1 257100.1 257400.1 257700.1 258000.1 258300.1 258600.1 258900.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 259200.00 sec
+Energy consumption: 94.21 kWh
+Number of VM migrations: 3982
+SLA: 0.00463%
+SLA perf degradation due to migration: 0.10%
+SLA time per active host: 4.65%
+Overall SLA violation: 0.50%
+Average SLA violation: 9.50%
+Number of host shutdowns: 1370
+Mean time before a host shutdown: 2097.91 sec
+StDev time before a host shutdown: 4059.63 sec
+Mean time before a VM migration: 19.18 sec
+StDev time before a VM migration: 7.45 sec
+Execution time - VM selection mean: 0.00001 sec
+Execution time - VM selection stDev: 0.00017 sec
+Execution time - host selection mean: 0.00018 sec
+Execution time - host selection stDev: 0.00067 sec
+Execution time - VM reallocation mean: 0.00003 sec
+Execution time - VM reallocation stDev: 0.00027 sec
+Execution time - total mean: 0.00042 sec
+Execution time - total stDev: 0.00106 sec
+
+Additional metrics:
+Completed cloudlets: 26/50
+Mean finished-cloudlet completion time: 196908.7646 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 13.7540%
+Peak requested CPU utilization: 147.1432%
+Host mean-utilization coefficient of variation: 1.349205
+
+=== THR+RS | 72 h | seed 33 ===
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 172800.1 173100.1 173400.1 173700.1 174000.1 174300.1 174600.1 174900.1 175200.1 175500.1 175800.1 176100.1 176400.1 176700.1 177000.1 177300.1 177600.1 177900.1 178200.1 178500.1 178800.1 179100.1 179400.1 179700.1 180000.1 180300.1 180600.1 180900.1 181200.1 181500.1 181800.1 182100.1 182400.1 182700.1 183000.1 183300.1 183600.1 183900.1 184200.1 184500.1 184800.1 185100.1 185400.1 185700.1 186000.1 186300.1 186600.1 186900.1 187200.1 187500.1 187800.1 188100.1 188400.1 188700.1 189000.1 189300.1 189600.1 189900.1 190200.1 190500.1 190800.1 191100.1 191400.1 191700.1 192000.1 192300.1 192600.1 192900.1 193200.1 193500.1 193800.1 194100.1 194400.1 194700.1 195000.1 195300.1 195600.1 195900.1 196200.1 196500.1 196800.1 197100.1 197400.1 197700.1 198000.1 198300.1 198600.1 198900.1 199200.1 199500.1 199800.1 200100.1 200400.1 200700.1 201000.1 201300.1 201600.1 201900.1 202200.1 202500.1 202800.1 203100.1 203400.1 203700.1 204000.1 204300.1 204600.1 204900.1 205200.1 205500.1 205800.1 206100.1 206400.1 206700.1 207000.1 207300.1 207600.1 207900.1 208200.1 208500.1 208800.1 209100.1 209400.1 209700.1 210000.1 210300.1 210600.1 210900.1 211200.1 211500.1 211800.1 212100.1 212400.1 212700.1 213000.1 213300.1 213600.1 213900.1 214200.1 214500.1 214800.1 215100.1 215400.1 215700.1 216000.1 216300.1 216600.1 216900.1 217200.1 217500.1 217800.1 218100.1 218400.1 218700.1 219000.1 219300.1 219600.1 219900.1 220200.1 220500.1 220800.1 221100.1 221400.1 221700.1 222000.1 222300.1 222600.1 222900.1 223200.1 223500.1 223800.1 224100.1 224400.1 224700.1 225000.1 225300.1 225600.1 225900.1 226200.1 226500.1 226800.1 227100.1 227400.1 227700.1 228000.1 228300.1 228600.1 228900.1 229200.1 229500.1 229800.1 230100.1 230400.1 230700.1 231000.1 231300.1 231600.1 231900.1 232200.1 232500.1 232800.1 233100.1 233400.1 233700.1 234000.1 234300.1 234600.1 234900.1 235200.1 235500.1 235800.1 236100.1 236400.1 236700.1 237000.1 237300.1 237600.1 237900.1 238200.1 238500.1 238800.1 239100.1 239400.1 239700.1 240000.1 240300.1 240600.1 240900.1 241200.1 241500.1 241800.1 242100.1 242400.1 242700.1 243000.1 243300.1 243600.1 243900.1 244200.1 244500.1 244800.1 245100.1 245400.1 245700.1 246000.1 246300.1 246600.1 246900.1 247200.1 247500.1 247800.1 248100.1 248400.1 248700.1 249000.1 249300.1 249600.1 249900.1 250200.1 250500.1 250800.1 251100.1 251400.1 251700.1 252000.1 252300.1 252600.1 252900.1 253200.1 253500.1 253800.1 254100.1 254400.1 254700.1 255000.1 255300.1 255600.1 255900.1 256200.1 256500.1 256800.1 257100.1 257400.1 257700.1 258000.1 258300.1 258600.1 258900.1 
+Experiment name: random_thr_rs_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 259200.00 sec
+Energy consumption: 103.63 kWh
+Number of VM migrations: 11518
+SLA: 0.03588%
+SLA perf degradation due to migration: 0.27%
+SLA time per active host: 13.09%
+Overall SLA violation: 2.92%
+Average SLA violation: 12.89%
+Number of host shutdowns: 3510
+Mean time before a host shutdown: 942.72 sec
+StDev time before a host shutdown: 1379.21 sec
+Mean time before a VM migration: 20.59 sec
+StDev time before a VM migration: 8.10 sec
+Execution time - VM selection mean: 0.00002 sec
+Execution time - VM selection stDev: 0.00018 sec
+Execution time - host selection mean: 0.00016 sec
+Execution time - host selection stDev: 0.00078 sec
+Execution time - VM reallocation mean: 0.00027 sec
+Execution time - VM reallocation stDev: 0.00121 sec
+Execution time - total mean: 0.00092 sec
+Execution time - total stDev: 0.00222 sec
+
+Additional metrics:
+Completed cloudlets: 26/50
+Mean finished-cloudlet completion time: 201856.0877 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 14.9307%
+Peak requested CPU utilization: 209.7530%
+Host mean-utilization coefficient of variation: 1.196363
+
+=== Energy-efficient | 72 h | seed 33 ===
+Starting random_energy_energy_0.8
+300.1 600.1 900.1 1200.1 1500.1 1800.1 2100.1 2400.1 2700.1 3000.1 3300.1 3600.1 3900.1 4200.1 4500.1 4800.1 5100.1 5400.1 5700.1 6000.1 6300.1 6600.1 6900.1 7200.1 7500.1 7800.1 8100.1 8400.1 8700.1 9000.1 9300.1 9600.1 9900.1 10200.1 10500.1 10800.1 11100.1 11400.1 11700.1 12000.1 12300.1 12600.1 12900.1 13200.1 13500.1 13800.1 14100.1 14400.1 14700.1 15000.1 15300.1 15600.1 15900.1 16200.1 16500.1 16800.1 17100.1 17400.1 17700.1 18000.1 18300.1 18600.1 18900.1 19200.1 19500.1 19800.1 20100.1 20400.1 20700.1 21000.1 21300.1 21600.1 21900.1 22200.1 22500.1 22800.1 23100.1 23400.1 23700.1 24000.1 24300.1 24600.1 24900.1 25200.1 25500.1 25800.1 26100.1 26400.1 26700.1 27000.1 27300.1 27600.1 27900.1 28200.1 28500.1 28800.1 29100.1 29400.1 29700.1 30000.1 30300.1 30600.1 30900.1 31200.1 31500.1 31800.1 32100.1 32400.1 32700.1 33000.1 33300.1 33600.1 33900.1 34200.1 34500.1 34800.1 35100.1 35400.1 35700.1 36000.1 36300.1 36600.1 36900.1 37200.1 37500.1 37800.1 38100.1 38400.1 38700.1 39000.1 39300.1 39600.1 39900.1 40200.1 40500.1 40800.1 41100.1 41400.1 41700.1 42000.1 42300.1 42600.1 42900.1 43200.1 43500.1 43800.1 44100.1 44400.1 44700.1 45000.1 45300.1 45600.1 45900.1 46200.1 46500.1 46800.1 47100.1 47400.1 47700.1 48000.1 48300.1 48600.1 48900.1 49200.1 49500.1 49800.1 50100.1 50400.1 50700.1 51000.1 51300.1 51600.1 51900.1 52200.1 52500.1 52800.1 53100.1 53400.1 53700.1 54000.1 54300.1 54600.1 54900.1 55200.1 55500.1 55800.1 56100.1 56400.1 56700.1 57000.1 57300.1 57600.1 57900.1 58200.1 58500.1 58800.1 59100.1 59400.1 59700.1 60000.1 60300.1 60600.1 60900.1 61200.1 61500.1 61800.1 62100.1 62400.1 62700.1 63000.1 63300.1 63600.1 63900.1 64200.1 64500.1 64800.1 65100.1 65400.1 65700.1 66000.1 66300.1 66600.1 66900.1 67200.1 67500.1 67800.1 68100.1 68400.1 68700.1 69000.1 69300.1 69600.1 69900.1 70200.1 70500.1 70800.1 71100.1 71400.1 71700.1 72000.1 72300.1 72600.1 72900.1 73200.1 73500.1 73800.1 74100.1 74400.1 74700.1 75000.1 75300.1 75600.1 75900.1 76200.1 76500.1 76800.1 77100.1 77400.1 77700.1 78000.1 78300.1 78600.1 78900.1 79200.1 79500.1 79800.1 80100.1 80400.1 80700.1 81000.1 81300.1 81600.1 81900.1 82200.1 82500.1 82800.1 83100.1 83400.1 83700.1 84000.1 84300.1 84600.1 84900.1 85200.1 85500.1 85800.1 86100.1 86400.1 86700.1 87000.1 87300.1 87600.1 87900.1 88200.1 88500.1 88800.1 89100.1 89400.1 89700.1 90000.1 90300.1 90600.1 90900.1 91200.1 91500.1 91800.1 92100.1 92400.1 92700.1 93000.1 93300.1 93600.1 93900.1 94200.1 94500.1 94800.1 95100.1 95400.1 95700.1 96000.1 96300.1 96600.1 96900.1 97200.1 97500.1 97800.1 98100.1 98400.1 98700.1 99000.1 99300.1 99600.1 99900.1 100200.1 100500.1 100800.1 101100.1 101400.1 101700.1 102000.1 102300.1 102600.1 102900.1 103200.1 103500.1 103800.1 104100.1 104400.1 104700.1 105000.1 105300.1 105600.1 105900.1 106200.1 106500.1 106800.1 107100.1 107400.1 107700.1 108000.1 108300.1 108600.1 108900.1 109200.1 109500.1 109800.1 110100.1 110400.1 110700.1 111000.1 111300.1 111600.1 111900.1 112200.1 112500.1 112800.1 113100.1 113400.1 113700.1 114000.1 114300.1 114600.1 114900.1 115200.1 115500.1 115800.1 116100.1 116400.1 116700.1 117000.1 117300.1 117600.1 117900.1 118200.1 118500.1 118800.1 119100.1 119400.1 119700.1 120000.1 120300.1 120600.1 120900.1 121200.1 121500.1 121800.1 122100.1 122400.1 122700.1 123000.1 123300.1 123600.1 123900.1 124200.1 124500.1 124800.1 125100.1 125400.1 125700.1 126000.1 126300.1 126600.1 126900.1 127200.1 127500.1 127800.1 128100.1 128400.1 128700.1 129000.1 129300.1 129600.1 129900.1 130200.1 130500.1 130800.1 131100.1 131400.1 131700.1 132000.1 132300.1 132600.1 132900.1 133200.1 133500.1 133800.1 134100.1 134400.1 134700.1 135000.1 135300.1 135600.1 135900.1 136200.1 136500.1 136800.1 137100.1 137400.1 137700.1 138000.1 138300.1 138600.1 138900.1 139200.1 139500.1 139800.1 140100.1 140400.1 140700.1 141000.1 141300.1 141600.1 141900.1 142200.1 142500.1 142800.1 143100.1 143400.1 143700.1 144000.1 144300.1 144600.1 144900.1 145200.1 145500.1 145800.1 146100.1 146400.1 146700.1 147000.1 147300.1 147600.1 147900.1 148200.1 148500.1 148800.1 149100.1 149400.1 149700.1 150000.1 150300.1 150600.1 150900.1 151200.1 151500.1 151800.1 152100.1 152400.1 152700.1 153000.1 153300.1 153600.1 153900.1 154200.1 154500.1 154800.1 155100.1 155400.1 155700.1 156000.1 156300.1 156600.1 156900.1 157200.1 157500.1 157800.1 158100.1 158400.1 158700.1 159000.1 159300.1 159600.1 159900.1 160200.1 160500.1 160800.1 161100.1 161400.1 161700.1 162000.1 162300.1 162600.1 162900.1 163200.1 163500.1 163800.1 164100.1 164400.1 164700.1 165000.1 165300.1 165600.1 165900.1 166200.1 166500.1 166800.1 167100.1 167400.1 167700.1 168000.1 168300.1 168600.1 168900.1 169200.1 169500.1 169800.1 170100.1 170400.1 170700.1 171000.1 171300.1 171600.1 171900.1 172200.1 172500.1 172800.1 173100.1 173400.1 173700.1 174000.1 174300.1 174600.1 174900.1 175200.1 175500.1 175800.1 176100.1 176400.1 176700.1 177000.1 177300.1 177600.1 177900.1 178200.1 178500.1 178800.1 179100.1 179400.1 179700.1 180000.1 180300.1 180600.1 180900.1 181200.1 181500.1 181800.1 182100.1 182400.1 182700.1 183000.1 183300.1 183600.1 183900.1 184200.1 184500.1 184800.1 185100.1 185400.1 185700.1 186000.1 186300.1 186600.1 186900.1 187200.1 187500.1 187800.1 188100.1 188400.1 188700.1 189000.1 189300.1 189600.1 189900.1 190200.1 190500.1 190800.1 191100.1 191400.1 191700.1 192000.1 192300.1 192600.1 192900.1 193200.1 193500.1 193800.1 194100.1 194400.1 194700.1 195000.1 195300.1 195600.1 195900.1 196200.1 196500.1 196800.1 197100.1 197400.1 197700.1 198000.1 198300.1 198600.1 198900.1 199200.1 199500.1 199800.1 200100.1 200400.1 200700.1 201000.1 201300.1 201600.1 201900.1 202200.1 202500.1 202800.1 203100.1 203400.1 203700.1 204000.1 204300.1 204600.1 204900.1 205200.1 205500.1 205800.1 206100.1 206400.1 206700.1 207000.1 207300.1 207600.1 207900.1 208200.1 208500.1 208800.1 209100.1 209400.1 209700.1 210000.1 210300.1 210600.1 210900.1 211200.1 211500.1 211800.1 212100.1 212400.1 212700.1 213000.1 213300.1 213600.1 213900.1 214200.1 214500.1 214800.1 215100.1 215400.1 215700.1 216000.1 216300.1 216600.1 216900.1 217200.1 217500.1 217800.1 218100.1 218400.1 218700.1 219000.1 219300.1 219600.1 219900.1 220200.1 220500.1 220800.1 221100.1 221400.1 221700.1 222000.1 222300.1 222600.1 222900.1 223200.1 223500.1 223800.1 224100.1 224400.1 224700.1 225000.1 225300.1 225600.1 225900.1 226200.1 226500.1 226800.1 227100.1 227400.1 227700.1 228000.1 228300.1 228600.1 228900.1 229200.1 229500.1 229800.1 230100.1 230400.1 230700.1 231000.1 231300.1 231600.1 231900.1 232200.1 232500.1 232800.1 233100.1 233400.1 233700.1 234000.1 234300.1 234600.1 234900.1 235200.1 235500.1 235800.1 236100.1 236400.1 236700.1 237000.1 237300.1 237600.1 237900.1 238200.1 238500.1 238800.1 239100.1 239400.1 239700.1 240000.1 240300.1 240600.1 240900.1 241200.1 241500.1 241800.1 242100.1 242400.1 242700.1 243000.1 243300.1 243600.1 243900.1 244200.1 244500.1 244800.1 245100.1 245400.1 245700.1 246000.1 246300.1 246600.1 246900.1 247200.1 247500.1 247800.1 248100.1 248400.1 248700.1 249000.1 249300.1 249600.1 249900.1 250200.1 250500.1 250800.1 251100.1 251400.1 251700.1 252000.1 252300.1 252600.1 252900.1 253200.1 253500.1 253800.1 254100.1 254400.1 254700.1 255000.1 255300.1 255600.1 255900.1 256200.1 256500.1 256800.1 257100.1 257400.1 257700.1 258000.1 258300.1 258600.1 258900.1 
+Experiment name: random_energy_energy_0.8
+Number of hosts: 50
+Number of VMs: 50
+Total simulation time: 259200.00 sec
+Energy consumption: 93.81 kWh
+Number of VM migrations: 3796
+SLA: 0.00456%
+SLA perf degradation due to migration: 0.09%
+SLA time per active host: 4.81%
+Overall SLA violation: 0.47%
+Average SLA violation: 9.32%
+Number of host shutdowns: 1347
+Mean time before a host shutdown: 2101.87 sec
+StDev time before a host shutdown: 4169.83 sec
+Mean time before a VM migration: 19.07 sec
+StDev time before a VM migration: 7.39 sec
+Execution time - VM selection mean: 0.00002 sec
+Execution time - VM selection stDev: 0.00031 sec
+Execution time - host selection mean: 0.00015 sec
+Execution time - host selection stDev: 0.00076 sec
+Execution time - VM reallocation mean: 0.00005 sec
+Execution time - VM reallocation stDev: 0.00048 sec
+Execution time - total mean: 0.00045 sec
+Execution time - total stDev: 0.00141 sec
+
+Additional metrics:
+Completed cloudlets: 26/50
+Mean finished-cloudlet completion time: 195474.7831 sec
+Initial VM allocation failures: 0
+Mean requested CPU utilization: 13.7680%
+Peak requested CPU utilization: 142.3289%
+Host mean-utilization coefficient of variation: 1.340125
